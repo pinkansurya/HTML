@@ -1,0 +1,13 @@
+.garis-tebal{
+    height: 10px;
+    background-color: brown;
+    border: none;
+}
+h1{
+    color:blueviolet;
+    text-align: center;
+}
+
+p{
+    color:black;
+}
